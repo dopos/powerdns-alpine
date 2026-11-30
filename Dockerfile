@@ -1,6 +1,6 @@
-FROM ghcr.io/dopos/docker-alpine:v3.21.3
+FROM ghcr.io/dopos/docker-alpine:v3.24.4
 
-ENV POWERDNS_VERSION=4.9.4 \
+ENV POWERDNS_VERSION=5.1.7 \
     MYSQL_DEFAULT_AUTOCONF=false \
     MYSQL_DEFAULT_HOST="mysql" \
     MYSQL_DEFAULT_PORT="3306" \

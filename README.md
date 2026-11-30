@@ -10,7 +10,7 @@
 
 ## Supported tags
 
-* PowerDNS Version 4.9.4
+* PowerDNS Version 5.1.7
 
 ## Usage
 
